@@ -1,5 +1,6 @@
 # Loan EMI Calculator
 
+**Live demo:** https://emi-calculator-two-nu.vercel.app/
 A small loan EMI calculator built with **React + Vite**. Enter a loan amount, annual interest rate and tenure, and it shows the **monthly EMI**, **total interest** and **total payment**. Invalid input shows a clear error message instead of a result.
 
 ## Run it
